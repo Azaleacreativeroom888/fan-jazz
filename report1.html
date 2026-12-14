@@ -181,24 +181,24 @@
 
   /* ---------- AWARD LIST ---------- */
   .awards{
-    max-width:720px;
+    max-width:640px;
     margin:0 auto;
-    padding:90px 24px 130px;
+    padding:56px 24px 90px;
     list-style:none;
   }
 
   .award{
     display:flex;
-    gap:26px;
-    padding:40px 0;
+    gap:16px;
+    padding:18px 0;
     border-bottom:1px solid var(--line);
   }
   .award:first-child{padding-top:0;}
   .award:last-child{border-bottom:none;}
 
   .award-cover{
-    width:84px;
-    height:84px;
+    width:44px;
+    height:44px;
     flex-shrink:0;
     border:1px solid var(--line);
     background:
@@ -210,38 +210,45 @@
 
   .award-meta{
     font-family:'Space Mono', monospace;
-    font-size:11.5px;
-    letter-spacing:0.08em;
+    font-size:10.5px;
+    letter-spacing:0.06em;
+    line-height:1.5;
     color:var(--gold-400);
-    margin-bottom:10px;
+    margin-bottom:4px;
   }
   .award-meta .year{color:var(--gold-300);}
 
+  .award-title{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:baseline;
+    gap:0 10px;
+  }
   .award-body h3{
     font-family:'Bodoni Moda', serif;
     font-weight:500;
-    font-size:23px;
+    font-size:18px;
+    line-height:1.4;
     color:var(--cream);
   }
 
   .award-body .artist{
-    display:block;
-    margin-top:2px;
-    font-size:15px;
+    font-size:14px;
     font-style:italic;
     color:var(--cream-dim);
   }
 
   .award-body p.impression{
-    margin-top:14px;
-    font-size:17.5px;
+    margin-top:4px;
+    font-size:15.5px;
+    line-height:1.6;
     color:var(--cream);
   }
 
   .end-mark{
     text-align:center;
-    padding:0 24px 130px;
-    margin-top:-70px;
+    padding:0 24px 90px;
+    margin-top:-40px;
     font-family:'Space Mono', monospace;
     font-size:11px;
     letter-spacing:0.3em;
@@ -250,8 +257,8 @@
   }
 
   @media (max-width:560px){
-    .award{gap:16px;}
-    .award-cover{width:64px; height:64px;}
+    .award{gap:12px;}
+    .award-cover{width:36px; height:36px;}
     nav ul{gap:16px;}
     nav a{font-size:10px;}
   }
@@ -359,9 +366,8 @@
     <div class="award-cover" style="--c1:#0f2140; --c2:#204070; --c3:#c9a55c;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">1965</span> — Album of the Year / Best Jazz Instrumental Album</p>
-      <h3>Getz/Gilberto</h3>
-      <span class="artist">Stan Getz &amp; João Gilberto</span>
-      <p class="impression">ジャズ作品として初めてアルバム・オブ・ザ・イヤーを獲った一枚。「The Girl from Ipanema」の涼しさは、理屈抜きで今聴いても新しい。</p>
+      <div class="award-title"><h3>Getz/Gilberto</h3><span class="artist">Stan Getz &amp; João Gilberto</span></div>
+      <p class="impression">今聴いても涼しくて新しい。</p>
     </div>
   </li>
 
@@ -369,9 +375,8 @@
     <div class="award-cover" style="--c1:#1a1424; --c2:#3a2450; --c3:#ddc084;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">1964</span> — Best Jazz Instrumental Album</p>
-      <h3>Seven Steps to Heaven</h3>
-      <span class="artist">Miles Davis</span>
-      <p class="impression">バンドの過渡期に録られた一枚だと知って聴き直すと、まとまりのなさすら面白く感じた。</p>
+      <div class="award-title"><h3>Seven Steps to Heaven</h3><span class="artist">Miles Davis</span></div>
+      <p class="impression">まとまりのなさも面白い。</p>
     </div>
   </li>
 
@@ -379,9 +384,8 @@
     <div class="award-cover" style="--c1:#050b1c; --c2:#0f2140; --c3:#8a7248;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">1969</span> — Best Jazz Instrumental Album</p>
-      <h3>Bill Evans at the Montreux Jazz Festival</h3>
-      <span class="artist">Bill Evans Trio</span>
-      <p class="impression">ライブ盤特有の間の緊張感が好き。スタジオ録音とは別人のような勢いがある。</p>
+      <div class="award-title"><h3>Bill Evans at the Montreux Jazz Festival</h3><span class="artist">Bill Evans Trio</span></div>
+      <p class="impression">ライブ盤ならではの緊張感が好き。</p>
     </div>
   </li>
 
@@ -389,9 +393,8 @@
     <div class="award-cover" style="--c1:#1a0e08; --c2:#3a2014; --c3:#c9a55c;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">1987</span> — Best Jazz Performance</p>
-      <h3>Tutu</h3>
-      <span class="artist">Miles Davis</span>
-      <p class="impression">エレクトリック期の音作りに最初は戸惑ったけれど、トランペットの音色だけは一貫して変わらないことに気づいた。</p>
+      <div class="award-title"><h3>Tutu</h3><span class="artist">Miles Davis</span></div>
+      <p class="impression">音作りに戸惑ったが、トランペットの音色は変わらない。</p>
     </div>
   </li>
 
@@ -399,9 +402,8 @@
     <div class="award-cover" style="--c1:#0a1730; --c2:#162e52; --c3:#ddc084;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">2008</span> — Album of the Year</p>
-      <h3>River: The Joni Letters</h3>
-      <span class="artist">Herbie Hancock</span>
-      <p class="impression">Getz/Gilbertoから43年ぶりにジャズ作品が獲った年。ジョニ・ミッチェルの曲をここまで静かに解体できるのかと驚いた。</p>
+      <div class="award-title"><h3>River: The Joni Letters</h3><span class="artist">Herbie Hancock</span></div>
+      <p class="impression">ジョニの曲をここまで静かに解体できるのかと驚いた。</p>
     </div>
   </li>
 
@@ -409,9 +411,8 @@
     <div class="award-cover" style="--c1:#162e52; --c2:#204070; --c3:#c9a55c;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">2025</span> — Best Jazz Performance</p>
-      <h3>Twinkle Twinkle Little Me</h3>
-      <span class="artist">Samara Joy &amp; Sullivan Fortner</span>
-      <p class="impression">現役の若い世代がこの部門を獲っているのを見ると、ジャズがまだ更新され続けているのを実感する。</p>
+      <div class="award-title"><h3>Twinkle Twinkle Little Me</h3><span class="artist">Samara Joy &amp; Sullivan Fortner</span></div>
+      <p class="impression">若い世代が獲ると、ジャズはまだ更新されていると感じる。</p>
     </div>
   </li>
 
@@ -419,9 +420,8 @@
     <div class="award-cover" style="--c1:#162e52; --c2:#204070; --c3:#c9a55c;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">2026</span> — ジャズ歌唱アルバム賞受賞</p>
-      <h3>Portrait</h3>
-      <span class="artist">Samara Joy</span>
-      <p class="impression">この曲好き！　明るくてポジティブで朝に太陽の下で歩いてるときに聴きたい。</p>
+      <div class="award-title"><h3>Portrait</h3><span class="artist">Samara Joy</span></div>
+      <p class="impression">この曲好き！朝の太陽の下で聴きたい。</p>
     </div>
   </li>
 
@@ -429,9 +429,8 @@
     <div class="award-cover" style="--c1:#162e52; --c2:#204070; --c3:#c9a55c;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">2026</span> — ジャズ歌唱アルバム賞ノミネート</p>
-      <h3>Elemental</h3>
-      <span class="artist">DeeDee Bridgewater & Bill Charlap</span>
-      <p class="impression">曲調は明るいし、ほぼ歌詞がない。こんな即興で歌ってる感じの曲なのに、すごくお洒落なの不思議。</p>
+      <div class="award-title"><h3>Elemental</h3><span class="artist">DeeDee Bridgewater &amp; Bill Charlap</span></div>
+      <p class="impression">ほぼ歌詞がないのに、すごくお洒落で不思議。</p>
     </div>
   </li>
 
@@ -439,9 +438,8 @@
     <div class="award-cover" style="--c1:#162e52; --c2:#204070; --c3:#c9a55c;"></div>
     <div class="award-body">
       <p class="award-meta"><span class="year">2026</span> — ジャズ歌唱アルバム賞ノミネート</p>
-      <h3>Fly</h3>
-      <span class="artist">Michael Mayo</span>
-      <p class="impression">光を感じる明るい曲。2026年の歌唱部門は明るい曲調が多い傾向。</p>
+      <div class="award-title"><h3>Fly</h3><span class="artist">Michael Mayo</span></div>
+      <p class="impression">光を感じる明るい曲。</p>
     </div>
   </li>
 
